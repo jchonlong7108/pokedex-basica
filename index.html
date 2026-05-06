@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokédex Básica</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="contenedor">
+        <h1>Buscador Pokémon</h1>
+
+        <!-- Contenedor del buscador (Combobox) -->
+        <div class="contenedor-buscador">
+            <input type="text" id="buscador" placeholder="Busca por nombre o número..." autocomplete="off">
+            <ul id="lista" class="oculto"></ul>
+        </div>
+
+        <!-- Tarjeta de información del Pokémon -->
+        <div id="tarjeta">
+            <div id="contenedor-imagen">
+                <div id="placeholder-imagen">Selecciona un pokemon</div>
+                <img id="imagen" src="" alt="Imagen del Pokémon" class="oculto">
+            </div>
+            
+            <h2 id="nombre">-</h2>
+            <p class="etiqueta-tipo"><strong>Tipo:</strong> <span id="tipo">-</span></p>
+            
+            <div class="estadisticas">
+                <div>
+                    <strong>HP</strong>
+                    <p id="hp">-</p>
+                </div>
+                <div>
+                    <strong>Ataque</strong>
+                    <p id="ataque">-</p>
+                </div>
+                <div>
+                    <strong>Defensa</strong>
+                    <p id="defensa">-</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
